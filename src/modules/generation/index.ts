@@ -25,6 +25,7 @@ export const generation = new Elysia({
 					...body,
 					userId: userId,
 					quizId: quizId,
+					userId: userId,
 				});
 				return {
 					success: true,
@@ -70,6 +71,7 @@ export const generation = new Elysia({
 					...body,
 					userId: userId,
 					summaryId: summaryId,
+					userId: userId,
 				});
 				return {
 					success: true,

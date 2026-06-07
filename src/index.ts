@@ -43,11 +43,13 @@ import { quiz } from "./modules/quiz";
 import { quizSession } from "./modules/session";
 import { subject } from "./modules/subject";
 import { theme } from "./modules/themes";
+import { attendance } from "./modules/attendance";
 import { websocket } from "./modules/websocket";
 import { summaries } from "./db/schema";
 import { summary } from "./modules/summary";
 import { faq } from "./modules/faq";
 import { questionChatModule } from "./modules/question-chat";
+
 
 // HTTP API app
 const app = new Elysia({
@@ -96,6 +98,7 @@ app.use(quizSession);
 app.use(summary);
 app.use(faq);
 app.use(questionChatModule);
+app.use(attendance);
 
 // WebSocket server setup
 wsApp.use(websocket);
